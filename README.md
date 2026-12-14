@@ -102,7 +102,7 @@ downloaded), see **[docs/usage.md](docs/usage.md)**.
 ## Build from source
 
 Requires macOS 14+ on Apple Silicon, plus Rust (pinned via `rust-toolchain.toml`),
-Node 22, pnpm, `just`, `cargo-nextest`, and the Xcode command-line tools.
+Node 26, pnpm, `just`, `cargo-nextest`, and the Xcode command-line tools.
 
 ```bash
 cd app && pnpm install

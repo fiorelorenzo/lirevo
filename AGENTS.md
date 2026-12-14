@@ -34,9 +34,9 @@ See `README.md` for end-user setup and `CHANGELOG.md` for milestone status.
 - **OS integration:** `cocoa` / `core-foundation` / `core-graphics` for
   CGEventTap (global hotkey); `objc2-app-kit` (`NSPasteboard`) + synthetic
   Cmd+V for text injection.
-- **Build tooling:** `just`, `cargo`, `pnpm`, `cargo-nextest`. Node 22 (see
+- **Build tooling:** `just`, `cargo`, `pnpm`, `cargo-nextest`. Node 26 (see
   `.nvmrc`; CI pins the same), pnpm 9.15.9 (pinned via `packageManager`; enable
-  with `corepack enable`), Rust 1.88 (see `rust-toolchain.toml`).
+  with `npm install -g pnpm@9.15.9`), Rust 1.88 (see `rust-toolchain.toml`).
 
 ## Repository layout
 
