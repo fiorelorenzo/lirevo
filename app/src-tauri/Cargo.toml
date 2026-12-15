@@ -4,7 +4,7 @@
 
 [package]
 name = "lirevo"
-version = "0.9.1"
+version = "0.9.2"
 description = "Lirevo — local AI scribe and agent for macOS"
 edition = "2021"
 # Not a member of the root workspace, so it cannot inherit license.workspace.
