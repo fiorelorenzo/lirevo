@@ -11,10 +11,9 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   same as 0.9.1, rebuilt with the current toolchain so the next release with
   real changes is not also the first one to prove the build still works.
 - The frontend now builds on Node 26, the current LTS line.
-- llama.cpp is now built without OpenSSL. The macOS build image moved to an
-  OpenSSL release the bundled HTTP library no longer compiled against, which had
-  blocked every macOS build since late October. Lirevo only loads local model
-  files and never used that library's HTTPS support.
+- llama.cpp is now built without OpenSSL: its bundled HTTP library failed to
+  compile against the OpenSSL on the macOS build runner. Lirevo only loads local
+  model files and never used that library's HTTPS support.
 
 ## [0.9.1] - 2026-07-25 — v0.9.1: pinned style examples no longer leak into dictated text
 
