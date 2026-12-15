@@ -14,3 +14,11 @@
 # `app/src-tauri/tauri.conf.json` -> bundle.macOS.minimumSystemVersion.
 [env]
 MACOSX_DEPLOYMENT_TARGET = "14.0"
+
+# llama-cpp-sys-2 forwards every `CMAKE_*` env var to the llama.cpp CMake
+# build. Hiding OpenSSL from `find_package` makes the vendored cpp-httplib
+# build without HTTPS support. Lirevo only loads local GGUF files and never
+# uses llama.cpp's HTTP client or server, and cpp-httplib 0.1.146 does not
+# compile against the const-correct OpenSSL 3.x headers now on the macOS
+# runner image (`X509_NAME *` initialised from a `const` pointer).
+CMAKE_DISABLE_FIND_PACKAGE_OpenSSL = "ON"
